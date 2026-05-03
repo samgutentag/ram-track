@@ -4,6 +4,8 @@ Live macOS RAM telemetry — bash collectors feeding a Vite/React dashboard.
 
 Two `cron`-friendly shell scripts sample memory pressure and top processes on the host, append rows to CSVs, and a small dashboard reads those CSVs through a Vite middleware plugin (no separate API server).
 
+![ram-track dashboard](docs/dashboard.png)
+
 ## Layout
 
 ```
