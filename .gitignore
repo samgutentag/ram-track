@@ -1,0 +1,10 @@
+# data — generated locally by the collector scripts
+*.csv
+
+# node
+node_modules/
+dist/
+*.tsbuildinfo
+
+# os
+.DS_Store
